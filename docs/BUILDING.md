@@ -96,3 +96,5 @@ cargo run --release --locked --manifest-path tools/type/Cargo.toml -- path/to/No
 ## 发布流程
 
 手动运行 [Desktop release candidates](../.github/workflows/desktop.yml) 得到五个经过启动验证的包。将验收完毕的 `site` 内容发布到 `gh-pages` 分支。手动运行 [Stage The Other Knock for release](../.github/workflows/stage.yml) 时提供桌面构建的运行编号和已测试 HTML 的 SHA-256。该流程核对桌面源码、取出实际游戏包、从 Pages 还原并验证离线版、汇总校验文件，只创建草稿。确认内容后再公开发布。
+
+公开后可运行[下载验证](../.github/workflows/verify-downloads.yml)。输入版本标签和校验清单本身的 SHA-256。该检查无需登录就能从公开发行页下载全部文件，校验文件内容及归档格式，并检查当前版本的快捷下载链接。
