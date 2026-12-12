@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>替我回家 · 实机预告与免费下载</title>
+  <meta name="theme-color" content="#0b0a0e">
+  <meta name="description" content="妈，门外那个也是我。看《替我回家》实机预告、翻看全家福，在浏览器中游玩全部五幕，或下载 Windows、macOS 和 Linux 版。">
+  <meta property="og:title" content="替我回家 · The Other Knock">
+  <meta property="og:description" content="假如有个人能学会你所有的动作，你还敢教她怎么回家吗？">
+  <meta property="og:image" content="https://benign.host/the-other-knock/media/cover.jpg">
+  <link rel="icon" href="../media/needle.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="store.css">
+  <script src="store.js" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="symbols">
+    <symbol id="start" viewBox="0 0 24 24"><path d="M5 2.5v19L21 12Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="go" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+    <symbol id="save" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="link" viewBox="0 0 24 24"><path d="m9 15 6-6M9 8l3-3a5 5 0 1 1 7 7l-3 3M8 9l-3 3a5 5 0 0 0 7 7l3-3"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img width="41" height="41" src="../media/needle.svg" alt="">The Other Knock</a>
+      <nav aria-label="导航">
+        <a href="#about">关于游戏</a>
+        <a href="#downloads">免费下载</a>
+        <a class="source" href="https://github.com/W-Mai/the-other-knock">GitHub <svg><use href="#go"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main id="top">
+    <div class="wrap">
+      <div class="title">
+        <h1>替我回家</h1>
+        <div class="genres"><span>心理恐怖</span><span>叙事解谜</span><span>单人</span></div>
+        <button class="share" id="share" type="button" aria-label="复制分享链接"><svg><use href="#link"/></svg><span aria-live="polite">分享</span></button>
+      </div>
+      <div class="showcase">
+        <section class="gallery" aria-label="实机画面" aria-roledescription="轮播">
+          <div class="theater" tabindex="0" aria-label="左右方向键切换画面">
+            <video playsinline preload="none" controls poster="../media/watch.jpg" aria-label="替我回家 30 秒实机预告" src="../media/trailer.mp4">
+              <track label="简体中文" kind="captions" srclang="zh" src="trailer.vtt">
+              <a href="../media/trailer.mp4">下载实机预告片</a>
+            </video>
+            <button type="button" class="screen-play" aria-label="播放实机预告">
+              <span class="reel"><i></i>实机预告</span>
+              <span class="disc"><svg><use href="#start"/></svg></span>
+              <span class="length">00:30</span>
+            </button>
+            <button class="enlarge" type="button" aria-label="放大截图" hidden>
+              <img src="../media/together.jpg" alt="玄关">
+              <span class="zoom"><svg><use href="#expand"/></svg></span>
+            </button>
+            <button type="button" class="skip back" aria-label="上一张"><svg><use href="#next"/></svg></button>
+            <button type="button" class="skip forward" aria-label="下一张"><svg><use href="#next"/></svg></button>
+          </div>
+          <div class="frames" role="group" aria-label="选择预告片或截图">
+            <button data-shot="trailer" aria-label="实机预告" aria-pressed="true"><img src="../media/watch.jpg" alt=""><svg><use href="#start"/></svg></button>
+            <button data-shot="together" aria-label="玄关 · 两只手印"><img src="../media/together.jpg" alt="两个人之间的红线横跨玄关"></button>
+            <button data-shot="supper" aria-label="家宴 · 五张嘴"><img src="../media/supper.jpg" alt="五个人影坐在饭桌对面，嘴里垂着红线"></button>
+            <button data-shot="grab" aria-label="家宴 · 桌子下面"><img src="../media/grab.jpg" alt="白手从桌下探出，抓向地板上的人偶"></button>
+            <button data-shot="album" aria-label="旧相片 · 一家人"><img src="../media/album.jpg" alt="全家福中，母亲揽着两名成年女儿"></button>
+            <button data-shot="chase" aria-label="裁缝间 · 线圈"><img src="../media/chase.jpg" alt="白衣人脚下的红线即将把红影围在圈里"></button>
+          </div>
+          <div class="legend"><span class="shot-name" aria-live="polite">实机预告</span><span class="ruler"></span><span class="counter">01 / 06</span></div>
+          <a class="video-fallback" hidden href="../media/trailer.mp4">当前浏览器无法播放预告，下载 MP4</a>
+        </section>
+        <aside>
+          <a class="cover" href="../" aria-label="打开《替我回家》完整版"><img src="../media/cover.jpg" alt="替我回家。一张脸从门缝里探进来。"></a>
+          <div class="summary">
+            <h2>「妈，门外那个也是我。」</h2>
+            <p>她晚你两秒踩上每一块地板。你得让她帮你开门。可她一旦学会了怎么回家，妈妈还认得出你吗？</p>
+            <dl>
+              <div><dt>游戏内容</dt><dd>五幕 · 四个结局</dd></div>
+              <div><dt>语言</dt><dd>简体中文</dd></div>
+              <div><dt>开发者</dt><dd><a href="https://github.com/W-Mai">W-Mai</a></dd></div>
+            </dl>
+          </div>
+          <div class="play-box">
+            <a class="play" href="../"><svg><use href="#start"/></svg>立即试玩</a>
+            <a class="take" href="#downloads"><svg><use href="#save"/></svg>下载</a>
+          </div>
+          <small>免费完整版　·　无需登录　·　手机请横屏</small>
+        </aside>
+      </div>
+      <section id="about">
+        <h2 class="rule">关于这款游戏</h2>
+        <div class="photograph">
+          <div>
+            <span class="chapter">旧相片　/　背面</span>
+            <p>左边是我。<br>每晚回家，我都敲三下。<br>右边是妹妹。<br>她总要多敲一下。</p>
+            <p>那晚，雪一直没停。</p>
+          </div>
+        </div>
+        <div class="story">
+          <section>
+            <h3><span>壹</span> 你们共用一双脚</h3>
+            <p>先踩住左手印，再去右边。等上两秒，另一个你就会站在原地。接下来的每一步，你都得替两个人打算。</p>
+          </section>
+          <section>
+            <h3><span>贰</span> 每张嘴都有一个结</h3>
+            <p>让红线绷紧，划断餐桌上的线结。五个人，一个人只能说一个字。在他们说完之前，小心桌子底下的手。</p>
+          </section>
+          <section>
+            <h3><span>叁</span> 别让妈妈替你选</h3>
+            <p>划掉一张脸，认出一段敲门声。有些决定要按住才能做出，有些决定只需要你迟迟不肯伸手。</p>
+          </section>
+        </div>
+      </section>
+      <section id="downloads">
+        <h2 class="rule">免费下载 <span>v1.0.0</span></h2>
+        <div class="downloads">
+          <div>
+            <h3>Windows</h3>
+            <p>完整解压，双击 The-Other-Knock.exe。保留同目录的 SDL2.dll。</p>
+            <div><a href="https://github.com/W-Mai/the-other-knock/releases/download/v1.0.0/The-Other-Knock-Windows-x64.zip"><svg><use href="#save"/></svg>x64</a></div>
+          </div>
+          <div>
+            <h3>macOS</h3>
+            <p>按 Mac 的芯片选一个版本，解压后打开「替我回家.app」。</p>
+            <div><a href="https://github.com/W-Mai/the-other-knock/releases/download/v1.0.0/The-Other-Knock-macOS-arm64.zip"><svg><use href="#save"/></svg>Apple Silicon</a>
+              <a href="https://github.com/W-Mai/the-other-knock/releases/download/v1.0.0/The-Other-Knock-macOS-x64.zip"><svg><use href="#save"/></svg>Intel</a></div>
+          </div>
+          <div>
+            <h3>Linux</h3>
+            <p>解压后进入目录，运行 <code>./Play.sh</code>。可加 <code>--software</code> 启用软件渲染。</p>
+            <div><a href="https://github.com/W-Mai/the-other-knock/releases/download/v1.0.0/The-Other-Knock-Linux-x64.tar.gz"><svg><use href="#save"/></svg>x64</a>
+              <a href="https://github.com/W-Mai/the-other-knock/releases/download/v1.0.0/The-Other-Knock-Linux-arm64.tar.gz"><svg><use href="#save"/></svg>ARM64</a></div>
+          </div>
+          <div>
+            <h3>离线网页版</h3>
+            <p>一个 HTML 文件就是整间屋子。下载后用新版浏览器打开，断网也能玩。</p>
+            <div><a href="https://github.com/W-Mai/the-other-knock/releases/download/v1.0.0/The-Other-Knock-Offline.html"><svg><use href="#save"/></svg>HTML</a></div>
+          </div>
+        </div>
+        <p class="notes">macOS 使用临时签名，未经 Apple 公证。Windows 程序没有发布者签名。系统可能提示确认来源。<br>
+          <a href="https://github.com/W-Mai/the-other-knock/releases/tag/v1.0.0">发行说明 <svg><use href="#go"/></svg></a>
+          <a href="https://github.com/W-Mai/the-other-knock/releases/download/v1.0.0/SHA256SUMS.txt">SHA-256 校验文件 <svg><use href="#save"/></svg></a></p>
+      </section>
+      <div class="warning">
+        <strong>内容提示</strong>
+        <span>含惊悚人像、追逐与家庭创伤主题。可按 M 静音，敲门声也有画面提示。游戏无需麦克风。</span>
+      </div>
+    </div>
+  </main>
+  <footer class="wrap"><span>替我回家　·　The Other Knock</span><a href="https://github.com/W-Mai/the-other-knock/blob/main/docs/BUILDING.md">Rust × Mirui 社区版 <svg><use href="#go"/></svg></a></footer>
+  <dialog aria-label="查看原图">
+    <img alt="游戏截图">
+    <button type="button" class="close" aria-label="关闭大图"><svg><use href="#cross"/></svg></button>
+    <button type="button" class="skip back" aria-label="上一张截图"><svg><use href="#next"/></svg></button>
+    <button type="button" class="skip forward" aria-label="下一张截图"><svg><use href="#next"/></svg></button>
+  </dialog>
+</body>
+</html>

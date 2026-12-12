@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" width="320" height="80">
+<title>免费下载 · DESKTOP + OFFLINE</title>
+<defs>
+  <linearGradient id="cloth" x2="1" y2=".6">
+    <stop stop-color="#2b2a32"/>
+    <stop offset="1" stop-color="#111015"/>
+  </linearGradient>
+</defs>
+<rect x=".5" y=".5" width="319" height="79" rx="4" fill="url(#cloth)" stroke="#514954"/>
+<g fill="none" stroke="#b9203c">
+  <path d="M228 -6Q223 25 326 70M202 85Q223 38 321 43M236 -8Q224 22 322 64" opacity=".55"/>
+  <path d="M277 55l7-21m3 20 6-15m4 22 5-16" stroke-width="2"/>
+</g>
+<path d="M42 21v27m-11-11 11 11 11-11M26 48v9h32v-9" fill="none" stroke="#faf7f6" stroke-width="3"/>
+<text x="81" y="38" fill="#fff" font-weight="bold" font-size="25" letter-spacing="4" font-family="'Songti SC','Noto Serif CJK SC','SimSun',serif">免费下载</text>
+<text x="82" y="60" fill="#d4ced6" font-size="12" letter-spacing="1.7" font-family="ui-monospace,'Courier New',monospace">DESKTOP + OFFLINE</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" width="320" height="80">
+<title>立即试玩 · PLAY IN BROWSER</title>
+<defs>
+  <linearGradient id="cloth" x2="1" y2=".6">
+    <stop stop-color="#ea183e"/>
+    <stop offset="1" stop-color="#9b0926"/>
+  </linearGradient>
+</defs>
+<rect x=".5" y=".5" width="319" height="79" rx="4" fill="url(#cloth)" stroke="#ff4b5a"/>
+<g fill="none" stroke="#ffacbe">
+  <path d="M228 -6Q223 25 326 70M202 85Q223 38 321 43M236 -8Q224 22 322 64" opacity=".55"/>
+  <path d="M277 55l7-21m3 20 6-15m4 22 5-16" stroke-width="2"/>
+</g>
+<path fill="#fff" d="M31 24l27 16-27 16z"/>
+<text x="81" y="38" fill="#fff" font-weight="bold" font-size="25" letter-spacing="4" font-family="'Songti SC','Noto Serif CJK SC','SimSun',serif">立即试玩</text>
+<text x="82" y="60" fill="#ffe9ee" font-size="12" letter-spacing="1.7" font-family="ui-monospace,'Courier New',monospace">PLAY IN BROWSER</text>
+</svg>

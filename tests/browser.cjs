@@ -1,5 +1,5 @@
 /**
- * Offline acceptance test of the delivered file. Only the test browser's
+ * End-to-end acceptance test of the shipped file or the public Pages game. Only the test browser's
  * animation clock is controlled. All actions arrive as genuine input events.
  * Run with playwright-core in NODE_PATH and CHROME set to a Chrome executable.
  */
@@ -34,8 +34,14 @@ async function run(){
         return orig.apply(this,args);
     };
   });
-  await page.goto(pathToFileURL(process.cwd()+'/dist/替我回家.html').href);
-  await page.waitForFunction(()=>document.querySelector('canvas').dataset.loaded==='true'||document.querySelector('#ready').innerText.includes('没能'),null,{polling:40,timeout:10000});
+  const url=process.env.GAME_URL || pathToFileURL(process.cwd()+'/dist/替我回家.html').href;
+  const online=/^https?:/.test(url);
+  if(online) {
+    page.on('response',r=>{ if (r.status()>=400) console.error('HTTP',r.status(),r.url());});
+    page.on('requestfailed',r=>console.error('Request failed',r.url(),r.failure()?.errorText));
+  }
+  await page.goto(url,{timeout:90000});
+  await page.waitForFunction(()=>document.querySelector('canvas').dataset.loaded==='true'||document.querySelector('#ready').innerText.includes('没能'),null,{polling:40,timeout:online?240000:10000});
   const step=async n=>{await page.evaluate(n=>window.advance(n*20),n);assert.deepEqual(errors,[])};
   const text=()=>page.locator('#words').textContent();
   const phase=()=>page.locator('canvas').getAttribute('data-phase');
@@ -132,8 +138,26 @@ async function run(){
   await step(390);await check('End(Mother)');await snap('mother');
   await pressed('3');await step(106);await check('Knock');await note('你还没敲');
   await snap('back');
-  assert.deepEqual(remote,[]);assert.deepEqual(errors,[]);
-  console.log('Passed. All four endings, both routes, '+await sounds()+' audio events. No network.');
+  if(online) {
+    const host=new URL(url);
+    const requests=remote.map(x=>new URL(x));
+    const outside=requests.filter(x=>x.origin!==host.origin);
+    // The public domain may inject its Cloudflare beacon into HTML responses.
+    assert.deepEqual(outside.filter(x=>x.origin!=='https://static.cloudflareinsights.com'
+      || !x.pathname.startsWith('/beacon.min.js/')),[]);
+    if(outside.length) console.log('Host provided Cloudflare Web Analytics.');
+    const parts=await page.evaluate(()=>{
+      const s=document.querySelector('script[type="module"]').textContent;
+      return JSON.parse(s.match(/const parts=(\[\[.*?\]\]);/)[1]).map(([src])=>new URL(src,location.href).href);
+    });
+    assert.ok(parts.length>0);
+    for(const part of parts) {
+      assert.equal(new URL(part).origin,host.origin);
+      assert.ok(remote.includes(part),'downloaded '+part);
+    }
+  } else { assert.deepEqual(remote,[]); }
+  assert.deepEqual(errors,[]);
+  console.log('Passed. All four endings, both routes, '+await sounds()+' audio events. '+(online?'All game payloads came from the game host.':'No network.'));
  }catch(e){
    for(const page of browser.contexts().flatMap(c=>c.pages()))await page.screenshot({path:folder+'failure.png'}).catch(()=>{});
    throw e;

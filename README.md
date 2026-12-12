@@ -1,15 +1,83 @@
-# 替我回家　The Other Knock
+# 替我回家　<sub>The Other Knock</sub>
 
-[![替我回家，门外的女人说「妈，门外那个也是我。」](media/cover.jpg)](https://benign.host/the-other-knock/)
+<table>
+<tr>
+<td width="64%" valign="top">
+<a href="https://benign.host/the-other-knock/store/"><img width="100%" src="media/preview.gif" alt="实机片段，红影学着你走过玄关，一只手突然伸上饭桌，床下的眼睛睁开了"></a>
+<br>
+<sub>▶ <a href="https://benign.host/the-other-knock/store/">观看有声预告</a>　·　00:30　·　实机录制</sub>
+</td>
+<td width="36%" valign="top">
+<a href="https://benign.host/the-other-knock/"><img width="100%" src="media/cover.jpg" alt="替我回家，点击封面进入游戏"></a>
+<br><br>
+<strong>「妈，门外那个也是我。」</strong>
+<br><br>
+有人晚你两秒走过同一块地板。你得先教会她怎么进门。<br><br>
+<sub>单人　·　心理恐怖　·　叙事解谜</sub>
+</td>
+</tr>
+</table>
 
-**[▶ 在线试玩](https://benign.host/the-other-knock/)**　·　[实机预告](media/trailer.mp4)　·　[下载桌面版](https://github.com/W-Mai/the-other-knock/releases)
+<p align="center"><a href="media/together.jpg"><img width="24%" src="media/together.jpg" alt="玄关，两个人和两个手印"></a> <a href="media/grab.jpg"><img width="24%" src="media/grab.jpg" alt="家宴，桌下伸出一只手"></a> <a href="media/watch.jpg"><img width="24%" src="media/watch.jpg" alt="床底，一只眼睛看着过去的你"></a> <a href="media/chase.jpg"><img width="24%" src="media/chase.jpg" alt="裁缝间，脚下的红线绕回原点"></a></p>
 
-你敲了三下门。屋里的人按你的节奏敲了回来。
+<p align="center"><a href="https://benign.host/the-other-knock/"><img width="32%" src="media/play.svg" alt="立即试玩网页版"></a> <a href="https://github.com/W-Mai/the-other-knock/releases/latest"><img width="32%" src="media/download.svg" alt="免费下载桌面版和离线版"></a> <a href="https://benign.host/the-other-knock/store/"><img width="32%" src="media/trailer.svg" alt="观看实机预告"></a></p>
 
-在这则单人互动怪谈里，有个红影会晚两秒走过你踩过的每一块地板。你得让它帮你把门打开。至于谁能回家，妈妈只认那三声。
+<p align="center"><strong>免费游玩</strong>　·　简体中文　·　五幕　·　四个结局　·　<a href="https://benign.host/the-other-knock/">网页版可完整通关</a></p>
 
-![家宴 · 把两个人之间的红线拉过桌上的结](media/grab.jpg)
+## 关于这款游戏
 
-用鼠标或手指点击、拖动，或者用 WASD 和方向键走路。Esc 暂停，R 重来，M 切换声音。
+小时候，妈妈跟我约好了暗号。回家敲三下，头两声挨得近，第三声隔一会儿再敲。
 
-由 Rust 和 [Mirui](https://crates.io/crates/mirui/0.61.2) 构建。所有图形和逻辑都在本机运行。[操作说明](docs/PLAY.txt) · [美术与原画](assets/ART.md)
+今天我站在门口，故意换了个节奏。
+
+**门里面，也换了。**
+
+《替我回家》是一则用脚步玩的怪谈。你穿白衣，她穿红衣。你们之间有一根扯不断的线。屋里每一样东西都认得你，只有妈妈要你证明。
+
+[![家宴，五个人坐在长桌另一头，每个人嘴里都垂着一根红线](media/supper.jpg)](https://benign.host/the-other-knock/store/#supper)
+
+- **和两秒前的自己合作。** 先踩住一只手印，再跑去另一边。等她赶上来，你们就能一起推开门。到了饭桌上，试着把那根线拉过桌上的结。
+- **被过去的脚步出卖。** 床底的眼睛睁开时，看见的是两秒前的你。现在该停下，还是趁它还没看见就跑？
+- **亲手改掉一张全家福。** 妈妈让你划掉一个人的脸。相纸会留下你划过的每一笔。你也可以先看看她自己的脸。
+- **让她学会回家。** 你敲门的间隔、你在相片上留下的痕迹、你们最后一次靠得有多近，都会跟着你走到门口。看过结局后，可以回到关键一幕改主意。
+
+[![全家福，妈妈坐在两个女儿中间](media/album.jpg)](https://benign.host/the-other-knock/store/#album)
+
+## 游玩《替我回家》
+
+| 平台 | 免费下载 | 启动方式 |
+| --- | --- | --- |
+| 浏览器 | **[直接开始](https://benign.host/the-other-knock/)**　·　[离线 HTML](https://github.com/W-Mai/the-other-knock/releases/latest/download/The-Other-Knock-Offline.html) | 使用支持 WebAssembly 和 gzip 解压流的新版浏览器。手机建议横屏。 |
+| Windows | [x64 · ZIP](https://github.com/W-Mai/the-other-knock/releases/latest/download/The-Other-Knock-Windows-x64.zip) | 完整解压，双击 `The-Other-Knock.exe`，保留同目录的 `SDL2.dll`。 |
+| macOS | [Apple Silicon](https://github.com/W-Mai/the-other-knock/releases/latest/download/The-Other-Knock-macOS-arm64.zip)　·　[Intel](https://github.com/W-Mai/the-other-knock/releases/latest/download/The-Other-Knock-macOS-x64.zip) | 解压后打开「替我回家.app」。 |
+| Linux | [x64](https://github.com/W-Mai/the-other-knock/releases/latest/download/The-Other-Knock-Linux-x64.tar.gz)　·　[ARM64](https://github.com/W-Mai/the-other-knock/releases/latest/download/The-Other-Knock-Linux-arm64.tar.gz) | 解压后执行 `./Play.sh`，也可加 `--software`。在 Ubuntu 22.04 构建。 |
+
+[查看发行说明](https://github.com/W-Mai/the-other-knock/releases/latest)　·　[核对 SHA-256](https://github.com/W-Mai/the-other-knock/releases/latest/download/SHA256SUMS.txt)　·　[下载预告片](https://benign.host/the-other-knock/media/trailer.mp4)
+
+macOS 包使用临时签名，未经 Apple 公证。Windows 程序没有发布者签名。系统可能会提示确认来源。
+
+<details>
+<summary><strong>操作与辅助选项</strong></summary>
+
+| 动作 | 鼠标或触屏 | 键盘 |
+| --- | --- | --- |
+| 敲门、翻看相片 | 轻点 | 空格或回车 |
+| 行走 | 点击目的地或拖动 | WASD 或方向键 |
+| 在相片上留下划痕 | 按住来回划，或连续点 | 从左到右，重复按 1、2 或 3 |
+| 认门 | 轻点重听，按住约一秒开门 | 1 左门、2 右门、3 电话 |
+| 暂停、重试、静音 | 右上角菜单 | Esc 或 P、R、M |
+| 结局后重选 | 点击出现的文字 | 1 至 4 |
+
+关掉声音也能从画面辨认敲击。网页版支持系统的「减少动态效果」偏好。节奏、走位和看过的结局只在本次运行中保留。游戏无需麦克风。
+
+</details>
+
+**内容提示**　含惊悚人像、突然出现的手、追逐与家庭创伤主题。
+
+## 灯灭以后
+
+这间屋子由 Rust 和 [Mirui 社区版 0.61.2](https://crates.io/crates/mirui/0.61.2) 搭成。一段 3.4 秒长的[步迹](src/thread.rs)同时驱动红影与线圈。Mirui 负责实时绘制、响应输入和合成声音，网页与桌面版共用同一套规则。
+
+[构建与代码导览](docs/BUILDING.md)　·　[九张原画与生成记录](assets/ART.md)　·　[Mirui 预览测试](tests/mirui.rs)　·　[报告问题](https://github.com/W-Mai/the-other-knock/issues)
+
+<p align="center"><sub>回家以后，别忘了数一数门外的脚步。</sub></p>
