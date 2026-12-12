@@ -1,19 +1,15 @@
-# 替我回家　<sub>The Other Knock</sub>
+# 替我回家 <sub><sup>The Other Knock</sup></sub>
+
+**「妈，门外那个也是我。」**　<sub>单人　·　心理恐怖　·　叙事解谜</sub>
 
 <table>
 <tr>
-<td width="64%" valign="top">
-<a href="https://benign.host/the-other-knock/store/"><img width="100%" src="media/preview.gif" alt="实机片段，红影学着你走过玄关，一只手突然伸上饭桌，床下的眼睛睁开了"></a>
-<br>
-<sub>▶ <a href="https://benign.host/the-other-knock/store/">观看有声预告</a>　·　00:30　·　实机录制</sub>
+<td width="65%" valign="middle">
+<a href="https://benign.host/the-other-knock/store/"><img width="100%" src="media/preview.gif" alt="实机动图，桌下伸来一只手，床底的眼睛睁开了。点此观看 30 秒有声预告"></a>
 </td>
-<td width="36%" valign="top">
-<a href="https://benign.host/the-other-knock/"><img width="100%" src="media/cover.jpg" alt="替我回家，点击封面进入游戏"></a>
-<br><br>
-<strong>「妈，门外那个也是我。」</strong>
-<br><br>
-有人晚你两秒走过同一块地板。你得先教会她怎么进门。<br><br>
-<sub>单人　·　心理恐怖　·　叙事解谜</sub>
+<td width="35%" valign="middle">
+<a href="https://benign.host/the-other-knock/"><img width="100%" src="media/cover.jpg" alt="替我回家，点击封面进入游戏"></a><br>
+<a href="https://benign.host/the-other-knock/store/#album"><img width="100%" src="media/album.jpg" alt="旧相片，母亲和两个女儿"></a>
 </td>
 </tr>
 </table>
@@ -22,7 +18,9 @@
 
 <p align="center"><a href="https://benign.host/the-other-knock/"><img width="32%" src="media/play.svg" alt="立即试玩网页版"></a> <a href="https://github.com/W-Mai/the-other-knock/releases/latest"><img width="32%" src="media/download.svg" alt="免费下载桌面版和离线版"></a> <a href="https://benign.host/the-other-knock/store/"><img width="32%" src="media/trailer.svg" alt="观看实机预告"></a></p>
 
-<p align="center"><strong>免费游玩</strong>　·　简体中文　·　五幕　·　四个结局　·　<a href="https://benign.host/the-other-knock/">网页版可完整通关</a></p>
+<p align="center"><a href="https://benign.host/the-other-knock/"><strong>免费玩完整故事</strong></a>　·　<a href="https://benign.host/the-other-knock/store/">30 秒有声预告</a>　·　<a href="https://github.com/W-Mai/the-other-knock/releases/latest">桌面与离线版</a></p>
+
+<p align="center"><sub>简体中文　/　五幕　/　四个结局　/　支持触屏</sub></p>
 
 ## 关于这款游戏
 
@@ -52,7 +50,7 @@
 | macOS | [Apple Silicon](https://github.com/W-Mai/the-other-knock/releases/latest/download/The-Other-Knock-macOS-arm64.zip)　·　[Intel](https://github.com/W-Mai/the-other-knock/releases/latest/download/The-Other-Knock-macOS-x64.zip) | 解压后打开「替我回家.app」。 |
 | Linux | [x64](https://github.com/W-Mai/the-other-knock/releases/latest/download/The-Other-Knock-Linux-x64.tar.gz)　·　[ARM64](https://github.com/W-Mai/the-other-knock/releases/latest/download/The-Other-Knock-Linux-arm64.tar.gz) | 解压后执行 `./Play.sh`，也可加 `--software`。在 Ubuntu 22.04 构建。 |
 
-[查看发行说明](https://github.com/W-Mai/the-other-knock/releases/latest)　·　[核对 SHA-256](https://github.com/W-Mai/the-other-knock/releases/latest/download/SHA256SUMS.txt)　·　[下载预告片](https://benign.host/the-other-knock/media/trailer.mp4)
+[查看发行说明](https://github.com/W-Mai/the-other-knock/releases/latest)　·　[核对 SHA-256](https://github.com/W-Mai/the-other-knock/releases/latest/download/SHA256SUMS.txt)　·　[公开下载验证](https://github.com/W-Mai/the-other-knock/actions/runs/48985297889)　·　[下载预告片](https://benign.host/the-other-knock/media/trailer.mp4)
 
 macOS 包使用临时签名，未经 Apple 公证。Windows 程序没有发布者签名。系统可能会提示确认来源。
 
