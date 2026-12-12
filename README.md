@@ -43,14 +43,14 @@
 
 ## 游玩《替我回家》
 
-| 平台 | 免费下载 | 启动方式 |
-| --- | --- | --- |
-| 浏览器 | **[直接开始](https://benign.host/the-other-knock/)**　·　[离线 HTML](https://github.com/W-Mai/the-other-knock/releases/latest/download/The-Other-Knock-Offline.html) | 使用支持 WebAssembly 和 gzip 解压流的新版浏览器。手机建议横屏。 |
-| Windows | [x64 · ZIP](https://github.com/W-Mai/the-other-knock/releases/latest/download/The-Other-Knock-Windows-x64.zip) | 完整解压，双击 `The-Other-Knock.exe`，保留同目录的 `SDL2.dll`。 |
-| macOS | [Apple Silicon](https://github.com/W-Mai/the-other-knock/releases/latest/download/The-Other-Knock-macOS-arm64.zip)　·　[Intel](https://github.com/W-Mai/the-other-knock/releases/latest/download/The-Other-Knock-macOS-x64.zip) | 解压后打开「替我回家.app」。 |
-| Linux | [x64](https://github.com/W-Mai/the-other-knock/releases/latest/download/The-Other-Knock-Linux-x64.tar.gz)　·　[ARM64](https://github.com/W-Mai/the-other-knock/releases/latest/download/The-Other-Knock-Linux-arm64.tar.gz) | 解压后执行 `./Play.sh`，也可加 `--software`。在 Ubuntu 22.04 构建。 |
+| 平台 | 免费下载与启动方式 |
+| --- | --- |
+| 浏览器 | **[直接开始](https://benign.host/the-other-knock/)**　·　[离线 HTML](https://github.com/W-Mai/the-other-knock/releases/latest/download/The-Other-Knock-Offline.html)<br>使用支持 WebAssembly 和 gzip 解压流的新版浏览器。手机建议横屏。 |
+| Windows | [x64 · ZIP](https://github.com/W-Mai/the-other-knock/releases/latest/download/The-Other-Knock-Windows-x64.zip)<br>完整解压，双击 `The-Other-Knock.exe`，保留同目录的 `SDL2.dll`。 |
+| macOS | [Apple Silicon](https://github.com/W-Mai/the-other-knock/releases/latest/download/The-Other-Knock-macOS-arm64.zip)　·　[Intel](https://github.com/W-Mai/the-other-knock/releases/latest/download/The-Other-Knock-macOS-x64.zip)<br>解压后打开「替我回家.app」。 |
+| Linux | [x64](https://github.com/W-Mai/the-other-knock/releases/latest/download/The-Other-Knock-Linux-x64.tar.gz)　·　[ARM64](https://github.com/W-Mai/the-other-knock/releases/latest/download/The-Other-Knock-Linux-arm64.tar.gz)<br>解压后执行 `./Play.sh`，也可加 `--software`。在 Ubuntu 22.04 构建。 |
 
-[查看发行说明](https://github.com/W-Mai/the-other-knock/releases/latest)　·　[核对 SHA-256](https://github.com/W-Mai/the-other-knock/releases/latest/download/SHA256SUMS.txt)　·　[公开下载验证](https://github.com/W-Mai/the-other-knock/actions/runs/48985297889)　·　[下载预告片](https://benign.host/the-other-knock/media/trailer.mp4)
+[发行说明](https://github.com/W-Mai/the-other-knock/releases/latest) · [SHA-256](https://github.com/W-Mai/the-other-knock/releases/latest/download/SHA256SUMS.txt) · [下载验证](https://github.com/W-Mai/the-other-knock/actions/runs/48985297889) · [预告片](https://benign.host/the-other-knock/media/trailer.mp4)
 
 macOS 包使用临时签名，未经 Apple 公证。Windows 程序没有发布者签名。系统可能会提示确认来源。
 
