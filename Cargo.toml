@@ -1,0 +1,43 @@
+[package]
+name = "the-other-knock"
+version = "1.0.0"
+edition = "2024"
+publish = false
+repository = "https://github.com/W-Mai/the-other-knock"
+description = "替我回家 · A handmade playable ghost story in Mirui"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[features]
+default = []
+desktop = ["mirui/sdl-audio", "mirui/sdl-gpu"]
+
+[dependencies]
+mirui = { version = "=0.61.2", features = ["audio", "preview"] }
+mirx = { version = "=0.61.2" }
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+mirui = { version = "=0.61.2", features = ["web-canvas", "web-audio"] }
+wasm-bindgen = "=0.2.130"
+web-sys = { version = "0.3", features = ["HtmlCanvasElement"] }
+
+[build-dependencies]
+mirx = { version = "=0.61.2" }
+png = "0.18.1"
+
+[[bin]]
+name = "the-other-knock"
+required-features = ["desktop"]
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 2
+debug = 0
+panic = "abort"
+
+[profile.dev.package.mirui]
+opt-level = 1
+
+[profile.dev.package.mirx]
+opt-level = 1

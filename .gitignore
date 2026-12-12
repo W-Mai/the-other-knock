@@ -1,0 +1,8 @@
+/.local/
+/target/
+/tools/type/target/
+/node_modules/
+/dist/
+/site/
+/pkg/
+.DS_Store

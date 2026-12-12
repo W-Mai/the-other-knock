@@ -1,0 +1,8 @@
+[package]
+name = "home-type"
+edition = "2024"
+version = "0.1.0"
+publish = false
+[dependencies]
+mirx = { version = "=0.61.2" }
+ab_glyph = "0.2.32"

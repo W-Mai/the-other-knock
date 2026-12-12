@@ -1,0 +1,19 @@
+替我回家   THE OTHER KNOCK     v1.0.0
+
+「妈，门外那个也是我。」
+
+开门
+  macOS       解压后打开“替我回家.app”。
+  Windows     完整解压，双击 The-Other-Knock.exe。请让 SDL2.dll 和它放在一起。
+  Linux       解压后在目录内运行 ./Play.sh。低配显卡可试 ./Play.sh --software。
+
+玩法
+  点击或按空格，按自己的节奏敲三下。
+  点击目的地、按住拖动，或用 WASD / 方向键行走。
+  M 切换声音，Esc 暂停，R 重来这一幕。
+  如果游戏叫你划掉一个人，想好再下手。
+
+游戏含惊悚人像、追逐和家庭创伤主题。敲击只记录在本次游戏内，不使用麦克风。
+运行库和字库许可随包提供。Mac 包采用临时签名，Windows 程序未做商业签名。
+
+https://github.com/W-Mai/the-other-knock
