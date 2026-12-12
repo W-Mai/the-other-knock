@@ -1,6 +1,6 @@
 # 替我回家 <sub><sup>The Other Knock</sup></sub>
 
-**「妈，门外那个也是我。」**　<sub>单人　·　心理恐怖　·　叙事解谜</sub>
+**「妈，门外那个也是我。」**　<sub>单人 · 心理恐怖 · 解谜</sub>
 
 <table>
 <tr>
@@ -18,7 +18,7 @@
 
 <p align="center"><a href="https://benign.host/the-other-knock/"><img width="32%" src="media/play.svg" alt="立即试玩网页版"></a> <a href="https://github.com/W-Mai/the-other-knock/releases/latest"><img width="32%" src="media/download.svg" alt="免费下载桌面版和离线版"></a> <a href="https://benign.host/the-other-knock/store/"><img width="32%" src="media/trailer.svg" alt="观看实机预告"></a></p>
 
-<p align="center"><a href="https://benign.host/the-other-knock/"><strong>免费玩完整故事</strong></a>　·　<a href="https://benign.host/the-other-knock/store/">30 秒有声预告</a>　·　<a href="https://github.com/W-Mai/the-other-knock/releases/latest">桌面与离线版</a></p>
+<p align="center"><a href="https://benign.host/the-other-knock/"><strong>免费畅玩</strong></a>　·　<a href="https://github.com/W-Mai/the-other-knock/releases/latest">桌面与离线版</a>　·　<a href="https://benign.host/the-other-knock/store/">30 秒预告</a></p>
 
 <p align="center"><sub>简体中文　/　五幕　/　四个结局　/　支持触屏</sub></p>
 

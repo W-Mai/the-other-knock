@@ -13,7 +13,7 @@
 
 **五幕，四个结局，一根红线。** 让她帮你推开玄关的门，扯断家宴上的线结，趁床底的眼睛没发现，撕下那张全家福。等你走到最后一扇门前，记得自己第一次是怎么敲的。
 
-[![实机动图，敲门、玄关、家宴、床底。点击观看有声版](https://raw.githubusercontent.com/W-Mai/the-other-knock/v1.0.0/media/preview.gif)](https://benign.host/the-other-knock/store/)
+<p align="center"><a href="https://benign.host/the-other-knock/store/"><img width="49%" src="https://raw.githubusercontent.com/W-Mai/the-other-knock/58dc07c6a60906c20219466bbd374ac6876ff984/media/preview.gif" alt="实机动图，家宴、床底、敲门和玄关。点此观看有声版"></a> <a href="https://benign.host/the-other-knock/store/#chase"><img width="49%" src="https://raw.githubusercontent.com/W-Mai/the-other-knock/v1.0.0/media/chase.jpg" alt="裁缝间，绕着她走，让脚下的线交叉"></a></p>
 
 **[▶ 在浏览器里玩完全部故事](https://benign.host/the-other-knock/)**　·　[观看 30 秒实机预告](https://benign.host/the-other-knock/store/)　·　[下载 MP4](https://github.com/W-Mai/the-other-knock/releases/download/v1.0.0/The-Other-Knock-Trailer.mp4)
 
@@ -28,7 +28,7 @@
 
 全部版本免费，简体中文。桌面包内含 SDL2。macOS 包采用临时签名，未经 Apple 公证，Windows 程序没有发布者签名，系统可能提示确认来源。Linux 包在 Ubuntu 22.04 构建。
 
-[校验文件 SHA-256](https://github.com/W-Mai/the-other-knock/releases/download/v1.0.0/SHA256SUMS.txt)　·　[五组桌面构建与验收](https://github.com/W-Mai/the-other-knock/actions/runs/48982447480)　·　[报告问题](https://github.com/W-Mai/the-other-knock/issues)
+[校验文件 SHA-256](https://github.com/W-Mai/the-other-knock/releases/download/v1.0.0/SHA256SUMS.txt)　·　[五组桌面构建与验收](https://github.com/W-Mai/the-other-knock/actions/runs/48982447480)　·　[公开下载验证](https://github.com/W-Mai/the-other-knock/actions/runs/48985297889)　·　[报告问题](https://github.com/W-Mai/the-other-knock/issues)
 
 ### 第一次进门
 
