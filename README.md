@@ -1,6 +1,10 @@
-# 替我回家 <sub><sup>The Other Knock</sup></sub>
+<h1 align="center">
+  <a href="https://benign.host/the-other-knock/"><img src="assets/needle.svg" width="112" alt="试玩《替我回家》"></a><br>
+  替我回家 <sub><sup>The&nbsp;Other&nbsp;Knock</sup></sub>
+</h1>
 
-**「妈，门外那个也是我。」**　<sub>单人 · 心理恐怖 · 解谜</sub>
+<p align="center"><strong>「妈，门外那个也是我。」</strong><br>
+<sub>单人 · 心理恐怖 · 解谜</sub></p>
 
 <table>
 <tr>
